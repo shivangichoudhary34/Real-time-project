@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Restaurant Menu</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            margin: 0;
+        }
+
+        .container {
+            width: 60%;
+            max-width: 600px;
+            margin: 30px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 5px;
+            color: #333;
+        }
+
+        .item {
+            display: flex;
+            justify-content: space-between;
+            margin: 10px 0;
+        }
+
+        input[type="number"] {
+            width: 60px;
+            padding: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            background: #28a745;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #218838;
+        }
+        .btn-group {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-group button {
+    flex: 1;
+}
+
+button[type="reset"] {
+    background: #dc3545;
+}
+
+button[type="reset"]:hover {
+    background: #c82333;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 12px 0;
+}
+
+.item-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* IMAGE STYLE */
+.item img {
+    width: 60px;
+    height: 60px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+<form action="/order" method="POST">
+
+    <h2>Main Course</h2>
+
+    <div class="item">
+        <span>Veg Biryani - ₹220</span>
+        <input type="number" name="veg_biryani" value="0">
+        <img src="../static/veg_biryani.jpg" alt="">
+    </div>
+
+    <div class="item">
+        <span>Chicken Biryani - ₹280</span>
+        <input type="number" name="chicken_biryani" value="0">
+        <img src="../static/chicken_biryani.jpg" alt="">
+    </div>
+
+    <div class="item">
+        <span>Butter Naan - ₹40</span>
+        <input type="number" name="butter_naan" value="0">
+        <img src="../static/butter_naan.jpg" alt="">
+    </div>
+
+    <div class="item">
+        <span>Paneer Butter Masala - ₹240</span>
+        <input type="number" name="paneer_butter_masala" value="0">
+        <img src="../static/paneer_masala.jpg" alt="">
+    </div>
+
+    <h2>Beverages</h2>
+
+    <div class="item">
+        <span>Coke - ₹40</span>
+        <input type="number" name="coke" value="0">
+        <img src="../static/coke.jpg" alt="">
+    </div>
+
+    <div class="item">
+        <span>Lemon Juice - ₹30</span>
+        <input type="number" name="lemon_juice" value="0">
+        <img src="../static/lemon_juice.jpg" alt="">
+    </div>
+
+    <div class="item">
+        <span>Coffee - ₹50</span>
+        <input type="number" name="coffee" value="0">
+        <img src="../static/coffee.jpg" alt="">
+    </div>
+
+    <h2>Desserts</h2>
+
+    <div class="item">
+        <span>Ice Cream - ₹60</span>
+        <input type="number" name="ice_cream" value="0">
+        <img src="../static/ice_cream.jpg" alt="">
+    </div>
+
+    <div class="item">
+        <span>Brownie - ₹90</span>
+        <input type="number" name="brownie" value="0">
+        <img src="../static/brownie.jpg" alt="">
+    </div>
+
+    <br>
+<div class="btn-group">
+    <button type="submit">Place Order</button>
+    <button type="reset">Reset</button>
+</div>
+
+
+</form>
+
+</div>
+
+</body>
+</html>
